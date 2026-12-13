@@ -28,48 +28,38 @@ I'm an **AI Specialist** who builds models that see, listen, and understand, fro
 
 ### 🚀 Featured projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| 🎙️ **[Moneer](https://github.com/moneerproject/Audio_Recognition)** | Graduation project: Whisper fine-tuned on 268 hours of Quranic audio to transcribe three Qira'at (Hafs, Warsh, Qaloon) | Whisper, PyTorch, ASR |
-| 👁️ **[Moraqeb](https://github.com/AnasKAN/Muraqeb)** | Multi-teacher distillation of a vision-language model into a compact SmolVLM student, built at Oxford with KAUST Academy | VLMs, Distillation, Qwen |
-| 📚 **[Oxford summer program](https://github.com/RaghadAl2/oxford-summer-program)** | Notebooks covering computer vision, NLP, and reinforcement learning | Python, PyTorch |
-| 🌐 **[Open data portal](https://github.com/RaghadAl2/opendata_project_laravel)** | A Laravel web app built around open data | Laravel, PHP |
+**🎙️ [Moneer: Quran speech-to-text](https://github.com/moneerproject/Audio_Recognition)**<br/>
+My graduation project. Whisper fine-tuned on 268 hours of Quranic audio to transcribe three Qira'at: Hafs, Warsh, and Qaloon.<br/>
+`Whisper` `Speech-to-text` `PyTorch`
+
+**👁️ [Moraqeb: distilling a vision-language model](https://github.com/AnasKAN/Muraqeb)**<br/>
+Multi-teacher distillation of large VLMs into a compact SmolVLM student. A KAUST Academy project built at Oxford.<br/>
+`Vision-language models` `Distillation` `Qwen`
+
+**📚 [Oxford summer program](https://github.com/RaghadAl2/oxford-summer-program)**<br/>
+Notebooks from the Advanced AI and Machine Learning programme: computer vision, NLP, and reinforcement learning.<br/>
+`Computer vision` `NLP` `Reinforcement learning`
+
+**🌐 [Open data portal](https://github.com/RaghadAl2/opendata_project_laravel)**<br/>
+A Laravel web app built around open data.<br/>
+`Laravel` `PHP`
 
 ---
 
 ### 🛠️ Tech stack
 
-**AI and ML**
-
 <p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ultralytics%20YOLO-111F68?style=for-the-badge&logo=yolo&logoColor=white" />
-  <img src="https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,cpp,java,postgres,django,laravel,git&perline=11" alt="Tech stack icons" />
 </p>
 
-**Languages**
-
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-</p>
-
-**Data, geospatial and tools**
-
-<p>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/YOLO-000000?style=for-the-badge" alt="YOLO" />
+  <img src="https://img.shields.io/badge/Whisper-000000?style=for-the-badge" alt="Whisper" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-000000?style=for-the-badge" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/Pandas-000000?style=for-the-badge" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-000000?style=for-the-badge" alt="NumPy" />
+  <img src="https://img.shields.io/badge/QGIS-000000?style=for-the-badge" alt="QGIS" />
+  <img src="https://img.shields.io/badge/Power%20BI-000000?style=for-the-badge" alt="Power BI" />
 </p>
 
 ---
@@ -82,11 +72,6 @@ I'm an **AI Specialist** who builds models that see, listen, and understand, fro
 </p>
 
 ---
-
-<p align="center">
-  <b>🌍 Arabic (native) · English</b><br/>
-  <sub>Always learning, always building 💜</sub>
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C4A7FF,50:5A3E9B,100:3B2266&height=110&section=footer" />
